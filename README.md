@@ -1,4 +1,4 @@
-# Multiplayer Racing Game (Unity)
+# ApexRacer 3D — Unity Multiplayer Racing Game
 
 ![Multiplayer Racing](docs/banner.png)
 
@@ -23,7 +23,7 @@ An open-source **3D Unity car racing game** featuring custom car and track model
 1. Install **Unity Hub** and a compatible Unity Editor version.
 2. Clone the repository:
    ```sh
-   git clone https://github.com/Alivavi0054/Game.git
+   git clone https://github.com/Alivavi0054/ApexRacer-3D.git
    ```
 3. In Unity Hub, click **Add** and select the `Finnished/` folder.
 4. Open the main scene and press **Play** in the Unity Editor.
